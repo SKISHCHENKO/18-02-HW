@@ -990,79 +990,117 @@ https://github.com/SKISHCHENKO/example-teamcity
 
 ---
 
-## 26. Скриншоты сделанные в процессе выполнения задания
+## Скриншоты выполнения задания
 
+### 1. Сеть и подсеть в Yandex Cloud
 
-### 1 
+Созданная сеть `teamcity-net` и подсеть `teamcity-subnet-a` в Yandex Cloud.
 
-Созданная сеть `teamcity-net` и подсеть `teamcity-subnet-a` в Yandex Cloud. 
-[img/task11_1.jpg](img/task11_1.jpg) 
+![Созданная сеть teamcity-net и подсеть teamcity-subnet-a](img/task11_1.jpg)
 
-### 2 
+---
+
+### 2. VM TeamCity Server
 
 VM `teamcity-server`: публичный IP `89.169.138.223`, внутренний IP `10.50.0.9`.
-[img/task11_2.png](img/task11_2.png) 
 
-### 3
+![VM teamcity-server](img/task11_2.png)
+
+---
+
+### 3. Первичный запуск TeamCity Server
 
 Первичный запуск TeamCity Server и проблема с правами Docker volume (`Restarting`).
-[img/task11_3.png](img/task11_3.png)
 
-### 4
+![Проблема с правами Docker volume TeamCity Server](img/task11_3.png)
+
+---
+
+### 4. Авторизованный TeamCity Agent
 
 TeamCity Agent подключён, авторизован и находится в состоянии `Connected`.
-[img/task11_4.png](img/task11_4.png)
 
-### 5
+![TeamCity Agent connected and authorized](img/task11_4.png)
+
+---
+
+### 5. Установка Nexus через Ansible
 
 Успешное выполнение Ansible playbook для установки Nexus.
-[img/task11_5.png](img/task11_5.png)
 
-### 6
+![Ansible playbook Nexus success](img/task11_5.png)
+
+---
+
+### 6. Репозитории Nexus
 
 Nexus Repository Manager: список репозиториев, включая `maven-releases`.
-[img/task11_6.png](img/task11_6.png)
 
-### 7
+![Nexus repositories](img/task11_6.png)
+
+---
+
+### 7. Настройки `maven-releases`
 
 Настройки репозитория `maven-releases` в Nexus.
-[img/task11_7.png](img/task11_7.png)
 
-### 8
+![Nexus maven-releases settings](img/task11_7.png)
+
+---
+
+### 8. Первая успешная сборка `master`
 
 Первая успешная сборка `master` после autodetect Maven-конфигурации.
-[img/task11_8.png](img/task11_8.png)
 
-### 9
+![TeamCity first master build](img/task11_8.png)
+
+---
+
+### 9. Успешный `Maven clean deploy`
 
 Успешная сборка `master` с шагом `Maven clean deploy`.
-[img/task11_9.png](img/task11_9.png)
 
-### 10
+![TeamCity Maven clean deploy success](img/task11_9.png)
+
+---
+
+### 10. Артефакт в Nexus
 
 Артефакт `plaindoll-0.0.2.jar` опубликован в Nexus `maven-releases`.
-[img/task11_10.png](img/task11_10.png)
 
-### 11
+![Artifact in Nexus maven-releases](img/task11_10.png)
+
+---
+
+### 11. Сборка `feature/add_reply`
 
 Сборка feature-ветки `feature/add_reply`, тесты прошли успешно.
-[img/task11_11.png](img/task11_11.png)
 
-### 12
+![TeamCity feature add reply build](img/task11_11.png)
+
+---
+
+### 12. TeamCity artifacts
 
 Повторная сборка `master` после настройки TeamCity artifacts, `.jar` появился во вкладке `Artifacts`.
-[img/task11_12.png](img/task11_12.png)
 
-### 13
+![TeamCity artifacts jar](img/task11_12.png)
+
+---
+
+### 13. История сборок
 
 История сборок TeamCity: `master`, `feature/add_reply`, успешные и исправленные сборки.
-[img/task11_13.png](img/task11_13.png)
 
-### 14
+![TeamCity build history](img/task11_13.png)
+
+---
+
+### 14. Созданные VM в Yandex Cloud
 
 Список созданных VM в Yandex Cloud: `teamcity-server`, `teamcity-agent`, `nexus-01`.
-[img/task11_14.png](img/task11_14.png)
 
+![Yandex Cloud virtual machines](img/task11_14.png)
 
 ## 27. Удаление ресурсов 
 
