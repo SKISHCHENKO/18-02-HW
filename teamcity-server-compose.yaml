@@ -1,0 +1,10 @@
+services:
+  teamcity-server:
+    image: jetbrains/teamcity-server:2026.1.1
+    container_name: teamcity-server
+    restart: always
+    ports:
+      - "8111:8111"
+    volumes:
+      - /opt/teamcity/datadir:/data/teamcity_server/datadir
+      - /opt/teamcity/logs:/opt/teamcity/logs
